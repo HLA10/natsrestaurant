@@ -1,17 +1,31 @@
 # Nat's Restaurant
 
-A static restaurant landing page for Nat's Restaurant.
+A Vite + React restaurant website for Nat's Restaurant.
 
 ## Development
 
-Run a local preview server from the repository root:
+Install dependencies:
 
 ```bash
-python3 -m http.server 4173
+npm install
 ```
 
-Then open `http://localhost:4173`.
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Then open the local URL printed by Vite.
+
+## Build
+
+Create a production build:
+
+```bash
+npm run build
+```
 
 ## Deployment
 
-The site is static and publishes directly from the repository root on Netlify.
+Netlify runs the Vite build and publishes the `dist` directory.
